@@ -1,0 +1,7 @@
+Place the file
+    diabetes_binary_health_indicators_BRFSS2015.csv
+in this folder before running R/00_main.R or python/pca_visualization.py.
+
+Get it from either:
+  1. https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
+  2. python python/download_dataset.py    (uses ucimlrepo)
